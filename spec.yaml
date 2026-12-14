@@ -61,8 +61,9 @@ requirements:
     channel: conda-forge
 
   # wd-partner-tasks: src/ecoscope-workflows-ext-wd (incident tasks: _incidents.py).
+  # 0.0.41: draw_incident_events_map can return a deck.gl JSON spec for the native map widget.
   - name: ecoscope-workflows-ext-wd
-    version: "0.0.19"
+    version: "0.0.41"
     channel: https://repo.prefix.dev/ecoscope-workflows-custom/
 
 rjsf-overrides:
@@ -333,21 +334,13 @@ workflow:
         task: draw_incident_events_map
         partial:
           tile_layers: ${{ workflow.base_maps.return }}
+          output_type: json
         mapvalues:
           argnames: df
           argvalues: ${{ workflow.incidents_split.return }}
 
-      - id: events_map_html
-        task: persist_text
-        partial:
-          root_path: ${{ env.ECOSCOPE_WORKFLOWS_RESULTS }}
-          filename_suffix: events_map
-        mapvalues:
-          argnames: text
-          argvalues: ${{ workflow.events_map.return }}
-
       - id: events_map_widget
-        task: create_map_widget_single_view
+        task: create_map_v2_widget_single_view
         skipif:
           conditions:
             - never
@@ -355,7 +348,7 @@ workflow:
           title: Map of incident events
         map:
           argnames: [view, data]
-          argvalues: ${{ workflow.events_map_html.return }}
+          argvalues: ${{ workflow.events_map.return }}
 
       - id: events_map_merged
         task: merge_widget_views
