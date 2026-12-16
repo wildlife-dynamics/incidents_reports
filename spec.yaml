@@ -51,7 +51,7 @@ metadata:
 
 requirements:
   - name: ecoscope-platform
-    version: ">=2.39.4,<3.0.0"
+    version: ">=2.49.0,<3.0.0"
     channel: https://repo.prefix.dev/ecoscope-workflows/
 
   # ecoscope-platform requires pydeck==0.9.2, which is only on conda-forge — pinned
@@ -593,6 +593,7 @@ workflow:
       filename_prefix: incident_events
       root_path: ${{ env.ECOSCOPE_WORKFLOWS_RESULTS }}
       sanitize: true
+      columns: null
 
   - id: events_csv_file
     task: create_files_single_view
