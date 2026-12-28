@@ -53,7 +53,7 @@
             "data": "2.0",
             "id": 2,
             "is_filtered": true,
-            "title": "Events per incident",
+            "title": "Avg. events per incident",
             "widget_type": "stat"
           },
           {
@@ -64,11 +64,284 @@
             "widget_type": "stat"
           },
           {
-            "data": "tmpfile",
+            "data": {
+              "initialViewState": {
+                "bearing": 0,
+                "latitude": -2.959271122077274,
+                "longitude": 39.70846615590072,
+                "pitch": 0,
+                "zoom": 7.0
+              },
+              "layers": [
+                {
+                  "@@type": "TiledBitmapLayer",
+                  "data": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+                  "id": "uuid",
+                  "maxZoom": 20,
+                  "minZoom": 0,
+                  "opacity": 1,
+                  "tileSize": 256,
+                  "widgetId": "None"
+                },
+                {
+                  "@@type": "TiledBitmapLayer",
+                  "data": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                  "id": "uuid",
+                  "maxZoom": 20,
+                  "minZoom": 0,
+                  "opacity": 0.5,
+                  "tileSize": 256,
+                  "widgetId": "None"
+                },
+                {
+                  "@@type": "ScatterplotLayer",
+                  "autoHighlight": false,
+                  "billboard": false,
+                  "data": [
+                    {
+                      "Event": "#3896",
+                      "Events here": 1,
+                      "Incident": "#4688 Kilifi Plant Monitoring",
+                      "State": "Active",
+                      "Time": "2026-07-07 13:06",
+                      "Type": "Invasive Plant Cover",
+                      "color": [
+                        27,
+                        175,
+                        122,
+                        255
+                      ],
+                      "event_type_display": "Invasive Plant Cover",
+                      "geometry": {
+                        "coordinates": [
+                          39.86324708120286,
+                          -3.6758717848588525
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    },
+                    {
+                      "Event": "#3906",
+                      "Events here": 1,
+                      "Incident": "#4688 Kilifi Plant Monitoring",
+                      "State": "Active",
+                      "Time": "2026-07-07 16:14",
+                      "Type": "Shrub Species",
+                      "color": [
+                        0,
+                        131,
+                        0,
+                        255
+                      ],
+                      "event_type_display": "Shrub Species",
+                      "geometry": {
+                        "coordinates": [
+                          39.868448,
+                          -3.667743
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    },
+                    {
+                      "Event": "#3907",
+                      "Events here": 1,
+                      "Incident": "#4688 Kilifi Plant Monitoring",
+                      "State": "Active",
+                      "Time": "2026-07-07 16:17",
+                      "Type": "Tree Species",
+                      "color": [
+                        42,
+                        120,
+                        214,
+                        255
+                      ],
+                      "event_type_display": "Tree Species",
+                      "geometry": {
+                        "coordinates": [
+                          39.868265,
+                          -3.667748
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    },
+                    {
+                      "Event": "#4650",
+                      "Events here": 1,
+                      "Incident": "#4688 Kilifi Plant Monitoring",
+                      "State": "Active",
+                      "Time": "2026-08-31 11:40",
+                      "Type": "Tree Species",
+                      "color": [
+                        42,
+                        120,
+                        214,
+                        255
+                      ],
+                      "event_type_display": "Tree Species",
+                      "geometry": {
+                        "coordinates": [
+                          39.861735,
+                          -3.644251
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    },
+                    {
+                      "Event": "#56983",
+                      "Events here": 1,
+                      "Incident": "#57029 (untitled)",
+                      "State": "Active",
+                      "Time": "2026-09-26 10:00",
+                      "Type": "eBird Kilifi",
+                      "color": [
+                        98,
+                        80,
+                        214,
+                        255
+                      ],
+                      "event_type_display": "eBird Kilifi",
+                      "geometry": {
+                        "coordinates": [
+                          39.8623563,
+                          -3.6654446
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    },
+                    {
+                      "Event": "#57076",
+                      "Events here": 1,
+                      "Incident": "#57078 Poaching",
+                      "State": "In review",
+                      "Time": "2026-10-01 11:09",
+                      "Type": "Animal Carcass",
+                      "color": [
+                        235,
+                        104,
+                        52,
+                        255
+                      ],
+                      "event_type_display": "Animal Carcass",
+                      "geometry": {
+                        "coordinates": [
+                          39.548484311801445,
+                          -2.242670459295695
+                        ],
+                        "type": "Point"
+                      },
+                      "radius": 6
+                    }
+                  ],
+                  "elevationScale": 1,
+                  "filled": true,
+                  "getFillColor": "@@=color",
+                  "getLineColor": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "getLineWidth": 1.0,
+                  "getPosition": "@@=geometry.coordinates",
+                  "getRadius": "@@=radius",
+                  "id": "ScatterplotLayer-0",
+                  "lineWidthMinPixels": 1.5,
+                  "lineWidthScale": 1,
+                  "lineWidthUnits": "pixels",
+                  "opacity": 0.95,
+                  "pickable": true,
+                  "radiusMinPixels": 0,
+                  "radiusScale": 1,
+                  "radiusUnits": "pixels",
+                  "stroked": true
+                }
+              ],
+              "mapProvider": "carto",
+              "mapStyle": "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json",
+              "parameters": {
+                "depthTest": false
+              },
+              "views": {
+                "@@type": "MapView",
+                "controller": true,
+                "repeat": true
+              },
+              "widgets": [
+                {
+                  "@@type": "NorthArrowWidget",
+                  "id": "uuid",
+                  "placement": "top-left",
+                  "style": {
+                    "transform": "scale(0.8)"
+                  }
+                },
+                {
+                  "@@type": "ScaleWidget",
+                  "id": "uuid",
+                  "placement": "bottom-left"
+                },
+                {
+                  "@@type": "SaveImageWidget",
+                  "id": "uuid",
+                  "placement": "top-right"
+                },
+                {
+                  "@@type": "LegendWidget",
+                  "id": "uuid",
+                  "legendValues": [
+                    {
+                      "title": "Event types",
+                      "values": [
+                        {
+                          "color": "#eb6834",
+                          "label": "Animal Carcass"
+                        },
+                        {
+                          "color": "#6250d6",
+                          "label": "eBird Kilifi"
+                        },
+                        {
+                          "color": "#1baf7a",
+                          "label": "Invasive Plant Cover"
+                        },
+                        {
+                          "color": "#008300",
+                          "label": "Shrub Species"
+                        },
+                        {
+                          "color": "#2a78d6",
+                          "label": "Tree Species"
+                        }
+                      ]
+                    }
+                  ],
+                  "placement": "bottom-right"
+                },
+                {
+                  "@@type": "TooltipWidget",
+                  "id": "TooltipWidget",
+                  "layerColumns": {
+                    "ScatterplotLayer-0": [
+                      "Event",
+                      "Type",
+                      "Time",
+                      "State",
+                      "Incident",
+                      "Events here"
+                    ]
+                  }
+                }
+              ]
+            },
             "id": 4,
             "is_filtered": true,
             "title": "Map of incident events",
-            "widget_type": "map"
+            "widget_type": "map_v2"
           },
           {
             "data": "tmpfile",
