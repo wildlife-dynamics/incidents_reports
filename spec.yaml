@@ -61,9 +61,9 @@ requirements:
     channel: conda-forge
 
   # wd-partner-tasks: src/ecoscope-workflows-ext-wd (incident tasks: _incidents.py).
-  # 0.0.41: draw_incident_events_map can return a deck.gl JSON spec for the native map widget.
+  # 0.0.42: Download CSV on the incident tables; tables readable in dark mode.
   - name: ecoscope-workflows-ext-wd
-    version: "0.0.41"
+    version: "0.0.42"
     channel: https://repo.prefix.dev/ecoscope-workflows-custom/
 
 rjsf-overrides:
